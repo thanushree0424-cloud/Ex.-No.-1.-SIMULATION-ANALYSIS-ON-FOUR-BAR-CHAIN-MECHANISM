@@ -52,11 +52,12 @@
 ![image](https://github.com/Sellakumar1987/Ex.-No.-1.-SIMULATION-ANALYSIS-ON-FOUR-BAR-CHAIN-MECHANISM/assets/113594316/b01469ff-cb80-4ca6-a6ef-ae521ee9b717)
 
 
-## Output:
+## Output:<img width="1905" height="900" alt="s22" src="https://github.com/user-attachments/assets/838ff27a-4deb-4502-a36d-d937dd59dbf7" />
 
 
-### Name:
-### Register Number: 
+
+### Name:THANUSHREE.S
+### Register Number: 26007899
 
 ## RESULT:
  ### Thus the displacement & velocity analysis for the given four bar chain mechanism is simulated.
